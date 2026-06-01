@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://win11game.io/sitemap.xml
+
+# Win11Game - Official Colour Prediction & Wingo Game Platform
+# Keywords: win11game, wingo game, win11 game, win11game login, win11game register
